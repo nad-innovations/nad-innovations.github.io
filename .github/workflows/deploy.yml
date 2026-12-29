@@ -38,7 +38,7 @@ jobs:
 
       - name: Build Angular Application
         run: |
-          npx ng build --configuration production --base-href /dan-innovations/
+          npx ng build --configuration production --base-href /
 
       - name: Prepare GitHub Pages Files
         shell: bash
